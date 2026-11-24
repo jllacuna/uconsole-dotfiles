@@ -1,0 +1,4 @@
+git:
+  diffContextSize: 9999
+  diffRenderers:
+    - command: delta --dark --paging=never --line-numbers
