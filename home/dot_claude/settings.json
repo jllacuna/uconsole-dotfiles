@@ -1,20 +1,26 @@
 {
+  "cleanupPeriodDays": 365,
   "env": {
     "DISABLE_AUTOUPDATER": "1"
   },
   "permissions": {
-    "additionalDirectories": [ "/tmp" ],
     "allow": [
       "WebFetch",
       "WebSearch"
     ],
     "defaultMode": "auto",
-    "blockReadsOutsideWorkingDirectories": true
+    "blockReadsOutsideWorkingDirectories": true,
+    "additionalDirectories": [
+      "/tmp",
+      "~/workspace"
+    ]
   },
   "autoUpdatesChannel": "stable",
   "theme": "dark",
   "editorMode": "vim",
   "remoteControlAtStartup": true,
   "agentPushNotifEnabled": true,
-  "cleanupPeriodDays": 365
+  "enabledPlugins": {
+    "figma@claude-plugins-official": true
+  }
 }
