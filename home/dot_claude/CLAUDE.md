@@ -16,6 +16,13 @@ When writing comments in code:
 - If the code is self-documenting, do not add any comments at all
 - Use de-facto standard comment formats. For example, if writing a comment for a javascript function, use JSDoc
 
+## Tests
+- Start test descriptions with a lowercase letter, e.g. `it('returns the default when there is no schedule', ...)`, unless the first word is a proper noun or a component/function name
+- Write test calls as ordinary function calls, with no space before the parentheses: `it(...)`, `test(...)`, `describe(...)`
+
+## Work time tracking
+I log work time in 15-minute intervals. When I ask how long we've been working (e.g. since a given message), work it out from the session transcript timestamps and round to the nearest 15-minute interval, giving it as hours:minutes. For example, 2 hours 41 minutes and 2 hours 52 minutes both round to 2:45.
+
 ## Source-controlled documentation
 When writing documentation that is source-controlled, such as a README:
 
